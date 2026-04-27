@@ -1,0 +1,13 @@
+# Local notebook/runtime output
+semantic_model_chaos_lab_output/
+.ipynb_checkpoints/
+
+# Python local environments
+.venv/
+__pycache__/
+*.pyc
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
