@@ -1,5 +1,7 @@
 # Semantic Link - Semantic Model Chaos Lab
 
+![Semantic Model Chaos Lab thumbnail](assets/thumbnail.png)
+
 Semantic Model Chaos Lab brings chaos engineering to Microsoft Fabric semantic models.
 
 Instead of only checking whether a model is healthy today, it asks a release-engineering question:
